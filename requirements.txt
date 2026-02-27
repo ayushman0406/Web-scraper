@@ -1,0 +1,7 @@
+selenium==4.16.0
+pandas==2.1.4
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+requests-html==0.10.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
